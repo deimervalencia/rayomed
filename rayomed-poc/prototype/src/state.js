@@ -1,0 +1,15 @@
+import {ACCOUNTS, TENANTS, authorize, DomainError} from './domain.js'
+import {seedTenant, seedGlobal} from './seed.js'
+const DEMO_KEY='rayomed-poc-v1';
+const SESSION_KEY='rayomed-poc-profile-v1';
+export const store={user:null, data:null,global:seedGlobal(),page:'dashboard',selectedPatient:null,selectedDate:null,search:'',notice:null,modal:null,filters:{},theme:'light'};
+function getPersisted(tid){try{const raw=localStorage.getItem(`${DEMO_KEY}:${tid}`);if(raw){const data=JSON.parse(raw);if(data?.tenantId===tid&&Array.isArray(data.patients))return data}}catch(e){console.warn('Datos demo no disponibles',e)}return seedTenant(tid)}
+export function login(email,password){const u=ACCOUNTS.find(x=>x.email.toLowerCase()===String(email).toLowerCase());if(!u||password!=='demo1234')throw new DomainError('DEMO_LOGIN','Selecciona una cuenta de demostración y utiliza la clave ficticia demo1234.');store.user=u;store.page=u.role==='platform_admin'?'platform':'dashboard';store.data=u.tenantId?getPersisted(u.tenantId):null;store.modal=null;store.search='';try{sessionStorage.setItem(SESSION_KEY,u.id)}catch(e){console.warn('Almacenamiento de sesión demo bloqueado')}return u}
+export function restore(){try{const id=sessionStorage.getItem(SESSION_KEY);const u=ACCOUNTS.find(x=>x.id===id);if(u){store.user=u;store.page=u.role==='platform_admin'?'platform':'dashboard';store.data=u.tenantId?getPersisted(u.tenantId):null;return true}}catch(e){console.warn('No se recuperó la sesión demo')}return false}
+export function logout(){store.user=null;store.data=null;store.page='login';store.modal=null;try{sessionStorage.removeItem(SESSION_KEY)}catch(e){}}
+export function tenant(){return TENANTS.find(x=>x.id===store.user?.tenantId)||null}
+export function requirePermission(permission){return authorize(store.user,permission,store.user?.role==='platform_admin'?null:store.user?.tenantId)}
+export function applyMutation(permission, updater, action='Operación de demostración'){requirePermission(permission);if(!store.data)throw new DomainError('FORBIDDEN','El operador SaaS no tiene acceso a datos de clínicas');const next=structuredClone(store.data);const result=updater(next);next.activity.unshift({at:new Date().toISOString(),actor:store.user.name,action});next.activity=next.activity.slice(0,30);next.audit.unshift({id:'e-'+crypto.randomUUID(),tenantId:next.tenantId,time:new Date().toISOString(),actor:store.user.name,action,entity:'DEMO',scope:'Operación',ip:'No aplica (simulación)'});next.audit=next.audit.slice(0,100);store.data=next;try{localStorage.setItem(`${DEMO_KEY}:${next.tenantId}`,JSON.stringify(next))}catch(e){console.warn('Persistencia demo no disponible',e)}return result}
+export function resetDemo(){if(!store.user?.tenantId)return;store.data=seedTenant(store.user.tenantId);try{localStorage.removeItem(`${DEMO_KEY}:${store.user.tenantId}`)}catch(e){}}
+export function setPage(page){store.page=page;store.search='';store.modal=null;store.selectedPatient=null;store.notice=null;try{location.hash=`#${page}`}catch(e){}}
+export function alertNotice(message,kind='success'){store.notice={message,kind}}

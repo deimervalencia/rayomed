@@ -1,0 +1,1 @@
+{"name":"rayomed-multitenant-interactive-prototype","private":true,"version":"0.1.0","type":"module","scripts":{"test":"node --test tests/*.test.mjs","check":"node --check src/domain.js && node --check src/seed.js && node --check src/state.js && node --check src/views.js && node --check src/main.js && npm test","dev":"python3 -m http.server 5177"},"engines":{"node":">=20"}}

@@ -1,0 +1,118 @@
+﻿id,prioridad,pregunta,estado_fuente,dominio_propuesto,prototipo_referencia,notas
+Q001,P0,"Si RayoMed existiera hoy, ¿qué problema concreto le resolvería al profesional de salud que actualmente no puede resolver bien?",Confirmado,Producto,dashboard,Respuesta registrada; no implica UAT legal
+Q002,P0,"¿Estamos construyendo un CRM comercial de clínicas, una plataforma clínica integral o un piloto comercial que crecerá a plataforma clínica?",Confirmado,Producto,dashboard,Respuesta registrada; no implica UAT legal
+Q003,P0,"¿A quién queremos vender primero: cirujano estético independiente, clínica estética, odontología, consultorio general o múltiples especialidades?",Confirmado,Producto,dashboard,Respuesta registrada; no implica UAT legal
+Q004,P0,¿Qué cinco funcionalidades tienen que estar operativas en la primera entrega para considerar que existe un producto vendible?,Confirmado,Producto,dashboard,Respuesta registrada; no implica UAT legal
+Q005,P0,¿Qué queda explícitamente fuera del piloto aunque aparezca en la visión comercial?,Confirmado,Producto,dashboard,Respuesta registrada; no implica UAT legal
+Q006,P1,¿Qué indicadores demostrarán el éxito del piloto?,Confirmado,Producto,dashboard,Respuesta registrada; no implica UAT legal
+Q007,P1,"¿Cuál es la ventaja que un cliente pagaría frente a usar Vtiger, Google Calendar, WhatsApp y su sistema clínico por separado?",Pendiente,Producto,dashboard,Requiere aprobación formal
+Q008,P1,"¿Qué nombre comercial, marca, dominios y público geográfico tendrá el producto?",Confirmado,Producto,dashboard,Respuesta registrada; no implica UAT legal
+Q009,P0,¿Qué clínica o profesional participará como piloto y quién puede validar cada flujo?,Confirmado,Producto,dashboard,Respuesta registrada; no implica UAT legal
+Q010,P0,Muéstrenos cómo atienden actualmente a un paciente desde el primer contacto hasta el seguimiento posterior.,Pendiente,Operación,dashboard,Requiere aprobación formal
+Q011,P0,"¿Cuántos profesionales, sedes, consultorios, agendas, agentes y usuarios operarán en el piloto?",Confirmado,Operación,dashboard,Respuesta registrada; no implica UAT legal
+Q012,P1,¿Cuáles son los principales tres cuellos de botella operativos actuales?,Confirmado,Operación,dashboard,Respuesta registrada; no implica UAT legal
+Q013,P1,¿Hay procedimientos o reglas de operación distintas entre especialistas y sedes?,Confirmado,Operación,dashboard,Respuesta registrada; no implica UAT legal
+Q014,P1,¿Qué software usan actualmente y cuáles deben seguir utilizando obligatoriamente?,Confirmado,Operación,dashboard,Respuesta registrada; no implica UAT legal
+Q015,P0,"¿Una cuenta representa a un profesional, una clínica, una empresa o un grupo con varias sedes?",Confirmado,Tenancy e identidad,"login,platform",Respuesta registrada; no implica UAT legal
+Q016,P0,¿Un médico puede trabajar para varias clínicas y acceder a varias organizaciones con la misma cuenta?,Confirmado,Tenancy e identidad,"login,platform",Respuesta registrada; no implica UAT legal
+Q017,P0,¿Quién es dueño de los datos cuando un profesional abandona la clínica o cambia de organización?,Confirmado,Tenancy e identidad,"login,platform",Respuesta registrada; no implica UAT legal
+Q018,P0,"¿Qué puede ver y modificar cada rol: administrador, médico, comercial, recepción y supervisor?",Confirmado,Tenancy e identidad,"login,platform",Respuesta registrada; no implica UAT legal
+Q019,P1,¿Los pacientes tendrán una cuenta propia o solo recibirán enlaces temporales?,Confirmado,Tenancy e identidad,"login,platform",Respuesta registrada; no implica UAT legal
+Q020,P1,"¿Se necesita administrador global de RayoMed para gestionar clientes, soporte, facturación SaaS y operaciones?",Confirmado,Tenancy e identidad,"login,platform",Respuesta registrada; no implica UAT legal
+Q021,P1,"¿Cómo se dan de alta, suspenden o eliminan organizaciones y usuarios?",Confirmado,Tenancy e identidad,"login,platform",Respuesta registrada; no implica UAT legal
+Q022,P0,"¿Qué diferencia existe para el negocio entre lead, contacto, paciente, cita y episodio de atención?",Confirmado,CRM,"leads,patients",Respuesta registrada; no implica UAT legal
+Q023,P0,¿Cómo detectan que una persona ya está registrada cuando llega por otro número o canal?,Confirmado,CRM,"leads,patients",Respuesta registrada; no implica UAT legal
+Q024,P0,¿Cuál es el proceso completo desde el primer mensaje hasta convertirse en paciente atendido?,Confirmado,CRM,"leads,patients",Respuesta registrada; no implica UAT legal
+Q025,P1,"¿Pueden existir varias oportunidades, procedimientos y cotizaciones para un mismo paciente?",Confirmado,CRM,"leads,patients",Respuesta registrada; no implica UAT legal
+Q026,P1,"¿De dónde llegan los contactos: WhatsApp, redes, web, referidos, llamadas o importaciones?",Confirmado,CRM,"leads,patients",Respuesta registrada; no implica UAT legal
+Q027,P1,¿Qué estados del pipeline deben ser globales y cuáles configurables por clínica?,Confirmado,CRM,"leads,patients",Respuesta registrada; no implica UAT legal
+Q028,P1,¿Qué acciones nunca deben ejecutarse automáticamente sobre el paciente sin validación humana?,Confirmado,CRM,"leads,patients",Respuesta registrada; no implica UAT legal
+Q029,P0,¿Google Calendar será la única agenda operativa o se permitirá gestionar la disponibilidad directamente en RayoMed?,Confirmado,Agenda,agenda,Respuesta registrada; no implica UAT legal
+Q030,P0,¿Qué debe ocurrir cuando dos personas intentan reservar el mismo cupo al mismo tiempo?,Confirmado,Agenda,agenda,Respuesta registrada; no implica UAT legal
+Q031,P0,"¿Qué tipos de cita existen y qué duración, preparación, modalidad y recursos requieren?",Confirmado,Agenda,agenda,Respuesta registrada; no implica UAT legal
+Q032,P0,"¿Quién puede crear, confirmar, cancelar y reprogramar citas, y con qué restricciones temporales?",Confirmado,Agenda,agenda,Respuesta registrada; no implica UAT legal
+Q033,P0,¿Qué sucede si Google Calendar está caído o una cita fue editada directamente allí?,Confirmado,Agenda,agenda,Respuesta registrada; no implica UAT legal
+Q034,P1,"¿La disponibilidad depende de médicos, consultorios, equipos, salas o combinaciones de recursos?",Confirmado,Agenda,agenda,Respuesta registrada; no implica UAT legal
+Q035,P1,"¿Qué ocurre con feriados, bloqueos personales, zonas horarias y varias sedes?",Confirmado,Agenda,agenda,Respuesta registrada; no implica UAT legal
+Q036,P1,"¿El check-in refleja un estado clínico, logístico o comercial, y quién puede cambiarlo?",Confirmado,Agenda,agenda,Respuesta registrada; no implica UAT legal
+Q037,P1,¿Cómo se resuelve una modificación de cita que llega duplicada o en desorden desde un webhook?,Confirmado,Agenda,agenda,Respuesta registrada; no implica UAT legal
+Q038,P0,"¿La preconsulta es solo un formulario comercial, un cuestionario preoperatorio o parte del expediente clínico?",Confirmado,Consulta digital,preconsult,Respuesta registrada; no implica UAT legal
+Q039,P0,¿Qué campos son realmente necesarios en el piloto y cuáles cambian según especialidad o procedimiento?,Confirmado,Consulta digital,preconsult,Respuesta registrada; no implica UAT legal
+Q040,P0,¿Quién revisa y valida respuestas sensibles y qué decisiones puede tomar a partir de ellas?,Confirmado,Consulta digital,preconsult,Respuesta registrada; no implica UAT legal
+Q041,P0,"¿Qué autorización debe dar la persona para tratamiento de datos personales, datos sensibles e imágenes?",Confirmado,Consulta digital,preconsult,Respuesta registrada; no implica UAT legal
+Q042,P1,"¿Puede el paciente guardar un avance, corregir datos o enviar el formulario más de una vez?",Confirmado,Consulta digital,preconsult,Respuesta registrada; no implica UAT legal
+Q043,P1,"¿Qué tamaño, formato, número de imágenes y política de eliminación se necesita?",Confirmado,Consulta digital,preconsult,Respuesta registrada; no implica UAT legal
+Q044,P1,"¿Cómo se gestiona el enlace si se comparte, expira, se usa desde otro dispositivo o el paciente solicita revocación?",Confirmado,Consulta digital,preconsult,Respuesta registrada; no implica UAT legal
+Q045,P0,"¿Qué se está cotizando exactamente: procedimiento, paquete, consulta, tratamiento o combinación de servicios?",Confirmado,Consulta digital,preconsult,Respuesta registrada; no implica UAT legal
+Q046,P0,"¿Quién define, aprueba y actualiza honorarios, salas, insumos, descuentos e impuestos?",Confirmado,Consulta digital,preconsult,Respuesta registrada; no implica UAT legal
+Q047,P0,¿El IMC modifica automáticamente un precio o solo aporta información que evalúa el especialista?,Confirmado,Consulta digital,preconsult,Respuesta registrada; no implica UAT legal
+Q048,P0,¿Qué significa que una cotización fue aceptada y qué operación posterior debe disparar?,Confirmado,Cotizaciones y paquetes,"quotes,packages",Respuesta registrada; no implica UAT legal
+Q049,P1,"¿Cuáles son las reglas de vigencia, versiones, reajustes y descuentos autorizados?",Confirmado,Cotizaciones y paquetes,"quotes,packages",Respuesta registrada; no implica UAT legal
+Q050,P1,"¿Cómo debe mostrarse el precio al paciente: desglosado, total, rangos, exclusiones y condiciones?",Confirmado,Cotizaciones y paquetes,"quotes,packages",Respuesta registrada; no implica UAT legal
+Q051,P1,¿Qué ocurre cuando cambian las tarifas después de enviar una propuesta?,Confirmado,Cotizaciones y paquetes,"quotes,packages",Respuesta registrada; no implica UAT legal
+Q052,P1,¿Quién puede enviar cotizaciones por WhatsApp y quién puede visualizar que fueron abiertas?,Confirmado,Cotizaciones y paquetes,"quotes,packages",Respuesta registrada; no implica UAT legal
+Q053,P0,"¿Quién es propietario del número WABA, de la cuenta Meta, de las plantillas y del historial de conversación?",Confirmado,Cotizaciones y paquetes,"quotes,packages",Respuesta registrada; no implica UAT legal
+Q054,P0,"¿EasyChatbot expondrá qué APIs, webhooks, eventos, estados y mecanismos de autenticación?",Confirmado,Cotizaciones y paquetes,"quotes,packages",Respuesta registrada; no implica UAT legal
+Q055,P0,"¿Quién confirma una cita o una cotización: el chatbot, RayoMed o una persona?",Confirmado,Cotizaciones y paquetes,"quotes,packages",Respuesta registrada; no implica UAT legal
+Q056,P0,"¿Qué sucede si el mensaje se envía dos veces, si el proveedor no responde o si la ventana de mensajería está cerrada?",Confirmado,Cotizaciones y paquetes,"quotes,packages",Respuesta registrada; no implica UAT legal
+Q057,P1,"¿Qué mensajes requiere el piloto: confirmación, recordatorio, encuesta, recontacto y campañas?",Confirmado,Cotizaciones y paquetes,"quotes,packages",Respuesta registrada; no implica UAT legal
+Q058,P1,¿Qué contexto del paciente puede recibir EasyChatbot y qué datos deben permanecer exclusivamente en RayoMed?,Confirmado,Historia clínica e IA,"clinical,inbox",Respuesta registrada; no implica UAT legal
+Q059,P1,¿Se requiere transferencia del bot a agente humano y regreso al bot?,Confirmado,Historia clínica e IA,"clinical,inbox",Respuesta registrada; no implica UAT legal
+Q060,P1,¿Cuántos recontactos se permiten y en qué horarios?,Confirmado,Historia clínica e IA,"clinical,inbox",Respuesta registrada; no implica UAT legal
+Q061,P0,La V9 excluye historia clínica propia; ¿confirmamos que así seguirá durante el piloto y en la primera versión comercial?,Confirmado,Historia clínica e IA,"clinical,inbox",Respuesta registrada; no implica UAT legal
+Q062,P0,"¿RayoMed almacenará únicamente preconsulta y datos comerciales o registrará valoración, diagnóstico, evolución, fórmulas o documentos clínicos?",Confirmado,Historia clínica e IA,"clinical,inbox",Respuesta registrada; no implica UAT legal
+Q063,P0,"Si el médico utiliza Dentalink u otro software, ¿RayoMed no se integra, muestra un enlace o intercambia datos con autorización?",Confirmado,Historia clínica e IA,"clinical,inbox",Respuesta registrada; no implica UAT legal
+Q064,P0,"¿Quién valida clínicamente diagnósticos, antecedentes, alergias y sugerencias de la IA?",Confirmado,Historia clínica e IA,"clinical,inbox",Respuesta registrada; no implica UAT legal
+Q065,P1,"Si se incorpora historia clínica en el futuro, ¿qué especialidades y formatos tendrán prioridad?",Confirmado,Historia clínica e IA,"clinical,inbox",Respuesta registrada; no implica UAT legal
+Q066,P1,"¿Se necesitan adjuntos, consentimientos específicos, firmas, órdenes o plantillas por especialidad?",Confirmado,Historia clínica e IA,"clinical,inbox",Respuesta registrada; no implica UAT legal
+Q067,P1,¿Quién puede corregir un registro clínico y cómo conservar la historia de modificaciones?,Confirmado,Mensajería e IA,inbox,Respuesta registrada; no implica UAT legal
+Q068,P0,"¿Qué tareas específicas de IA deben funcionar en el piloto, y cuál es la entrada y salida esperada de cada una?",Confirmado,Mensajería e IA,inbox,Respuesta registrada; no implica UAT legal
+Q069,P0,¿Qué decisiones nunca puede tomar la IA sin confirmación explícita del médico?,Confirmado,Mensajería e IA,inbox,Respuesta registrada; no implica UAT legal
+Q070,P0,¿Qué nivel de precisión se requiere y cómo se probará sobre casos anonimizados revisados por especialistas?,Confirmado,Mensajería e IA,inbox,Respuesta registrada; no implica UAT legal
+Q071,P0,¿Qué datos personales o de salud pueden enviarse a proveedores externos de modelos?,Confirmado,Mensajería e IA,inbox,Respuesta registrada; no implica UAT legal
+Q072,P1,¿Quién corrige una sugerencia errónea y dónde se registra lo que propuso la IA frente a lo finalmente aprobado?,Confirmado,Mensajería e IA,inbox,Respuesta registrada; no implica UAT legal
+Q073,P1,¿Cuándo se activa IA y cuándo basta una regla normal?,Confirmado,Mensajería e IA,inbox,Respuesta registrada; no implica UAT legal
+Q074,P1,"¿Existe presupuesto máximo por cliente, usuario o transacción para el uso de IA?",Confirmado,Mensajería e IA,inbox,Respuesta registrada; no implica UAT legal
+Q075,P1,¿Se requiere un asistente conversacional dentro de la aplicación además de EasyChatbot en WhatsApp?,Confirmado,Mensajería e IA,inbox,Respuesta registrada; no implica UAT legal
+Q076,P0,¿Qué tipo de prestador y qué operaciones exactas facturará la clínica piloto?,Confirmado,Facturación y RIPS,billing,Respuesta registrada; no implica UAT legal
+Q077,P0,"¿Qué normativa, anexos, catálogos y reglas tributarias vigentes aplican a esos casos?",Confirmado,Facturación y RIPS,billing,Respuesta registrada; no implica UAT legal
+Q078,P0,"¿El piloto debe emitir factura electrónica y reportar RIPS, o basta registrar movimientos sin emitir documentos fiscales?",Confirmado,Facturación y RIPS,billing,Respuesta registrada; no implica UAT legal
+Q079,P0,¿Dataico será el proveedor contratado y ofrece todos los endpoints y ambientes necesarios?,Confirmado,Facturación y RIPS,billing,Respuesta registrada; no implica UAT legal
+Q080,P1,"¿Cómo se resuelven anulaciones, notas crédito, devoluciones, anticipos y pagos parciales?",Confirmado,Facturación y RIPS,billing,Respuesta registrada; no implica UAT legal
+Q081,P1,¿Quién responde cuando un documento es rechazado por el proveedor o por la entidad receptora?,Confirmado,Facturación y RIPS,billing,Respuesta registrada; no implica UAT legal
+Q082,P1,¿Hay clínicas que no usarán este módulo porque ya tienen software de facturación?,Confirmado,Facturación y RIPS,billing,Respuesta registrada; no implica UAT legal
+Q083,P0,¿Por qué se eligió una instancia de Vtiger por cliente y qué condiciones harían replantear esa decisión?,Confirmado,Arquitectura e integraciones,integrations,Respuesta registrada; no implica UAT legal
+Q084,P0,"¿Cuál sistema es fuente de verdad para cada entidad: usuario, organización, lead, paciente, cita, cotización, conversación y documento?",Confirmado,Arquitectura e integraciones,integrations,Respuesta registrada; no implica UAT legal
+Q085,P0,"¿Qué sucede cuando una operación afecta a Vtiger, Google y WhatsApp, pero uno de los tres falla?",Confirmado,Arquitectura e integraciones,integrations,Respuesta registrada; no implica UAT legal
+Q086,P0,"¿Qué eventos/webhooks se consumirán, con qué identificadores se resuelven tenants y cómo se evitan eventos duplicados?",Confirmado,Arquitectura e integraciones,integrations,Respuesta registrada; no implica UAT legal
+Q087,P1,¿Qué operaciones requerirán respuesta inmediata y cuáles pueden terminar en segundo plano?,Confirmado,Arquitectura e integraciones,integrations,Respuesta registrada; no implica UAT legal
+Q088,P1,"¿Cómo se crea automáticamente un cliente nuevo con su instancia, configuración, permisos, catálogos y salud de integración?",Confirmado,Arquitectura e integraciones,integrations,Respuesta registrada; no implica UAT legal
+Q089,P1,¿Cómo se hará el versionado y despliegue de personalizaciones en decenas o cientos de instancias Vtiger?,Confirmado,Arquitectura e integraciones,integrations,Respuesta registrada; no implica UAT legal
+Q090,P1,¿Qué datos persistirá el Core además de los que almacene Vtiger?,Confirmado,Arquitectura e integraciones,integrations,Respuesta registrada; no implica UAT legal
+Q091,P0,¿Quién es responsable del tratamiento de los datos y quién actúa como encargado para cada integración?,Confirmado,Seguridad,"login,RBAC",Respuesta registrada; no implica UAT legal
+Q092,P0,"¿Qué campos y documentos se consideran sensibles, quién puede verlos y bajo qué contexto?",Confirmado,Seguridad,"login,RBAC",Respuesta registrada; no implica UAT legal
+Q093,P0,"¿Qué debe quedar auditado: acceso, vista de fotos, descarga, exportación, edición, IA y consulta de registros?",Confirmado,Seguridad,"login,RBAC",Respuesta registrada; no implica UAT legal
+Q094,P0,"¿Qué debe ocurrir ante una solicitud de revocación, rectificación, eliminación o acceso a datos?",Confirmado,Seguridad,"login,RBAC",Respuesta registrada; no implica UAT legal
+Q095,P1,"¿Cómo se gestionarán cifrado, secretos, credenciales API, URLs firmadas y rotación de llaves?",Confirmado,Seguridad,"login,RBAC",Respuesta registrada; no implica UAT legal
+Q096,P1,"¿Qué política de retención aplica a leads, fotos, cotizaciones, conversaciones, consentimientos y backups?",Hipótesis,Seguridad,"login,RBAC",Requiere aprobación formal
+Q097,P1,"¿Qué plan de respuesta ante incidentes, recuperación y notificación existe?",Confirmado,Seguridad,"login,RBAC",Respuesta registrada; no implica UAT legal
+Q098,P0,¿Cuáles son las tres tareas diarias que recepción y médicos deben completar en menos pasos?,Confirmado,UX/UI,dashboard,Respuesta registrada; no implica UAT legal
+Q099,P0,"¿La primera entrega será web responsive, PWA, app móvil o combinación?",Confirmado,UX/UI,dashboard,Respuesta registrada; no implica UAT legal
+Q100,P1,"¿Se requiere un panel distinto para administrador, médico, recepción y paciente?",Confirmado,UX/UI,dashboard,Respuesta registrada; no implica UAT legal
+Q101,P1,¿Qué datos deben aparecer en la vista del día sin exponer información clínica a usuarios no autorizados?,Confirmado,UX/UI,dashboard,Respuesta registrada; no implica UAT legal
+Q102,P1,"¿Qué idiomas, formatos de fecha, accesibilidad y zona horaria deben soportarse desde el comienzo?",Confirmado,UX/UI,dashboard,Respuesta registrada; no implica UAT legal
+Q103,P1,"¿Con qué criterios se aprobará el diseño: prototipo clickable, tareas de usuario, tiempos, accesibilidad?",Confirmado,UX/UI,dashboard,Respuesta registrada; no implica UAT legal
+Q104,P0,"¿Cuántas clínicas, usuarios concurrentes, citas y mensajes por día debemos soportar en piloto y primer año?",Confirmado,NFR/DevOps,docs,Respuesta registrada; no implica UAT legal
+Q105,P0,¿Qué disponibilidad se espera y qué pasa operacionalmente si RayoMed no está disponible durante atención?,Confirmado,NFR/DevOps,docs,Respuesta registrada; no implica UAT legal
+Q106,P0,"¿Qué presupuesto hay para infraestructura, proveedores, tokens de IA, mensajes y mantenimiento mensual?",Confirmado,NFR/DevOps,docs,Respuesta registrada; no implica UAT legal
+Q107,P1,"¿Qué entornos son necesarios: desarrollo, QA, staging y producción?",Confirmado,NFR/DevOps,docs,Respuesta registrada; no implica UAT legal
+Q108,P1,"¿Qué observabilidad requieren: métricas, logs, trazas, alertas y panel de salud de proveedores?",Confirmado,NFR/DevOps,docs,Respuesta registrada; no implica UAT legal
+Q109,P1,¿Cómo se verifican backups y restauraciones completas por cliente sin afectar otros clientes?,Confirmado,NFR/DevOps,docs,Respuesta registrada; no implica UAT legal
+Q110,P1,"¿El producto debe seguir operando si EasyChatbot, Meta, Vtiger, Dataico o Google tienen una interrupción?",Confirmado,NFR/DevOps,docs,Respuesta registrada; no implica UAT legal
+Q111,P0,¿Cuál es la fecha objetivo y qué compromisos reales existen con el cliente piloto?,Confirmado,Entrega y validación,docs,Respuesta registrada; no implica UAT legal
+Q112,P0,¿Quién decide cambios de alcance y quién firma la aceptación de cada funcionalidad?,Confirmado,Entrega y validación,docs,Respuesta registrada; no implica UAT legal
+Q113,P0,¿Qué recorrido extremo a extremo debe demostrar el piloto para considerarse aprobado?,Confirmado,Entrega y validación,docs,Respuesta registrada; no implica UAT legal
+Q114,P0,"¿Cuáles son los criterios mínimos de calidad: pruebas, seguridad, rendimiento, documentación y monitoreo?",Confirmado,Entrega y validación,docs,Respuesta registrada; no implica UAT legal
+Q115,P1,"¿Qué acceso al código, entornos, credenciales sandbox y documentación aportarán los aliados?",Confirmado,Entrega y validación,docs,Respuesta registrada; no implica UAT legal
+Q116,P1,¿Qué se hace si una decisión bloqueante no se resuelve a tiempo?,Confirmado,Entrega y validación,docs,Respuesta registrada; no implica UAT legal
+Q117,P1,¿Cómo se registrarán cambios de requisitos después de aprobar el SDD?,Confirmado,Entrega y validación,docs,Respuesta registrada; no implica UAT legal

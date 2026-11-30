@@ -22,6 +22,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm test
+      - run: node --test rayomed-poc/prototype/tests/*.test.mjs
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
